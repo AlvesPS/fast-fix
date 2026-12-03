@@ -50,3 +50,7 @@ cp -r skills/* ~/.claude/skills/
 ```
 
 Depois é só dizer ao Claude algo como *"meu computador está lento"* ou chamar `/fast-fix`.
+
+## Licença
+
+[MIT](LICENSE)
